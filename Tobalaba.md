@@ -8,9 +8,9 @@ enode://a370d5fd55959f20af6d1565b151a760c1372f5a2aaf674d4892cd4fd2de0d1f672781cd
 enode://da019fa5fb1fda105100d68a986938ec15ac5c6ff69d6e4ad3e350e377057f3e67e33aea5feb22d5cdcfc22041d141c8453c77baa64a216fff98f191ca76b3ec@18.220.108.238:30303
 enode://0f8245b0ffcc74e8a267ae6263125d54837804c551694b1bab1c3e8c1cf688838716db5c94d85927f8aa7e4666d3f10155febf1f9d0a03357f114dc546b976a8@46.101.99.49:30303
 enode://8e3afef50c265e67f0210ce3c1c65df3c837ec0ab2b61ffe538031c2dc2515b2a2033f7bfee2b6812d432eaf9ef02bde066d217d6e216b78ae80b92c88b34cf7@51.140.43.240:30303
+~~~~
 
-
-start parity with
+#### Start parity with
 
 ~~~~
 ./parity --chain tobalaba --reserved-peers myPrivateNetwork.txt --pruning=archive --rpcapi "web3,eth,personal" --db-compaction=ssd --cache-size=2048
